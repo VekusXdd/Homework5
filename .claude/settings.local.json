@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.\\\\gradlew.bat assembleDebug:*)",
+      "Bash(cmd /c \"gradlew.bat assembleDebug\")",
+      "Bash(cmd /c \"gradlew.bat assembleDebug 2>&1\")",
+      "Bash(cmd.exe:*)",
+      "Bash(C:\\\\\\\\dev\\\\\\\\android\\\\\\\\Lesson5\\\\\\\\gradlew.bat:*)"
+    ]
+  }
+}
